@@ -1,0 +1,23 @@
+{
+  "name": "atividade-1---reajuste-de-sal-rio",
+  "version": "1.0.0",
+  "description": "atv",
+  "keywords": [
+    "atv"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "npm init"
+  },
+  "license": "ISC",
+  "author": "henrique pires",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
