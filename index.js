@@ -3,7 +3,6 @@ import express from 'express';
 const host  = '0.0.0.0';
 const porta = 3000;
 const server = express();
-import express from 'express';
 
 server.get('/', (req, res) => {
     res.send(`
